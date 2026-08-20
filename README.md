@@ -2,10 +2,10 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxspa.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/uber-for-massage/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/uber-for-massage/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/uber-for-massage/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/uber-for-massage/#features)
 
-**MXSpa** is a production-ready, white-label Uber For Massage clone: a complete on-demand service marketplace with user, pro, and admin panels — delivered with **100% source code ownership** in **6 working days**.
+**mxspa** is a production-ready, white-label Uber For Massage clone: a complete on-demand service marketplace with user, pro, and admin panels — delivered with **100% source code ownership** in **6 working days**.
 
 > 🛠️ **See it running before you talk to anyone.** Live user app, pro dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/uber-for-massage#demo). No sales call required.
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$3,699**, transparent on the [solution page](https://miracuves.com/uber-for-massage/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$3,699**, transparent on the [solution page](https://miracuves.com/uber-for-massage/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom on-demand platforms run $80k–$350k and 5–10 months. A proven white-la
 ## 📚 Resources
 
 - 📖 [Uber For Massage Clone — Full Solution Page](https://miracuves.com/uber-for-massage) (features, pricing, demos, FAQ)
-- 💰 [How Much Does an On-Demand App Cost in 2026?](https://miracuves.com/uber-for-massage#pricing) pricing breakdown & what's included
-- 📝 [Best Uber For Massage Clone Script in 2026](https://miracuves.com/uber-for-massage/blog/) features, pricing & launch guide
-- 🧠 [Multi-Category Marketplace Mechanics](https://miracuves.com/uber-for-massage/blog/) services taxonomy, take rates
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/uber-for-massage/facts/) every claim we make, verified
+- 💰 [How Much Does an On-Demand App Cost in 2026?](https://miracuves.com/uber-for-massage#features) pricing breakdown & what's included
+- 📝 [Best Uber For Massage Clone Script in 2026](https://miracuves.com/uber-for-massage#features) features, pricing & launch guide
+- 🧠 [Multi-Category Marketplace Mechanics](https://miracuves.com/uber-for-massage#features) services taxonomy, take rates
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/uber-for-massage#faq) every claim we make, verified
+- 💻 [Uber For Massage Clone — Technical Stack](https://miracuves.com/uber-for-massage#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Uber For Massage Clone — How It Works / User Flow](https://miracuves.com/uber-for-massage#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom on-demand platforms run $80k–$350k and 5–10 months. A proven white-la
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/uber-for-massage/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/uber-for-massage/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: uber for massage clone, uber for massage clone script, on-demand, local services, home services, white label Thumbtack, service marketplace, Flutter on-demand, Node.js marketplace*
 
@@ -106,7 +108,7 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Uber For Massage Clone
-{MX_NAME}         MXSpa
+{MX_NAME}         mxspa
 {CATEGORY}        On-Demand Service Marketplace Platform
 {DEMO_WEB}        mxspa.mimeld.com
 {PRICE}           $3,699
